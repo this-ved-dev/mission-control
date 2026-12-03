@@ -5,11 +5,11 @@ description = "Go/No-Go launch console: anomaly reports in, human-approved brief
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "anthropic>=2.10.0",
-    "fastapi>=0.164.0",
+    "anthropic>=2.14.0",
+    "fastapi>=0.165.0",
     "jinja2>=3.1.6",
     "python-multipart>=0.0.34",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
 ]
 
 [tool.uv]
@@ -39,10 +39,10 @@ allowed-confusables = ["–"]  # en dash in display ranges like 98–100
 [dependency-groups]
 dev = [
     "beautifulsoup4>=4.15.0",
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
     "pytest-socket>=0.8.1",
-    "ruff>=0.17.5",
+    "ruff>=0.17.6",
 ]
